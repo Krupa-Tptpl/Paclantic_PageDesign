@@ -1,0 +1,44 @@
+{
+  "id": "31095731-52b1-4846-afa6-bd799790d089",
+  "name": "Page Design Extension",
+  "publisher": "Default publisher",
+  "version": "1.0.0.1",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "", 
+  "dependencies": [
+    {
+      "id": "c6ad7dc5-be26-43b8-ab56-7860e7defe20",
+      "name": "Packing Module",
+      "version": "1.0.0.14",
+      "publisher": "Default publisher"
+    },
+    {
+      "id": "7d4ba73e-5e9f-4494-bb0f-86237fffa140",
+      "name": "Paclantic Naturals Reports",
+      "version": "1.0.0.13",
+      "publisher": "Default publishers"
+    },
+    {
+      "id": "9aed0843-d121-4152-8c27-83646cc6dd12",
+      "name": "Paclantic Naturals Enhancement",
+      "version": "1.0.0.14",
+      "publisher": "Default publisher"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "18.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50149
+    }
+  ],
+  "showMyCode": true,
+  "runtime": "7.0"
+}
