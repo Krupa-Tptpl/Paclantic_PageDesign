@@ -6,7 +6,7 @@
             "request": "launch",
             "type": "al",
             "environmentType": "Sandbox",
-            "environmentName": "Prod_Copy_2023JAN30",
+            "environmentName": "Prod_Copy_29032024",
             "startupObjectId": 22,
             "startupObjectType": "Page",
             "breakOnError": true,
